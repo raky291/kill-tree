@@ -1,0 +1,51 @@
+{
+	"name": "@raky291/kill-tree",
+	"version": "0.1.0",
+	"description": "Kill a process tree by PID after validating the script path in its command line.",
+	"keywords": [
+		"kill",
+		"kill-tree",
+		"process",
+		"pid",
+		"process-tree",
+		"tree-kill"
+	],
+	"license": "MIT",
+	"author": "Alejandro López Almeida",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/raky291/kill-tree.git"
+	},
+	"bugs": {
+		"url": "https://github.com/raky291/kill-tree/issues"
+	},
+	"homepage": "https://github.com/raky291/kill-tree#readme",
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"packageManager": "pnpm@12.31.0",
+	"files": [
+		"dist"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"scripts": {
+		"build": "tsdown",
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check .",
+		"format": "biome check --write ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.12",
+		"@types/node": "^22.20.8",
+		"tsdown": "^0.23.13",
+		"typescript": "^6.0.3",
+		"vitest": "^5.1.2"
+	}
+}
